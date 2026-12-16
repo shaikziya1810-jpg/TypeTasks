@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TypeTasks - My Task Manager</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <main class="container">
+        <h1>TypeTasks</h1>
+        <p>Manage your daily tasks.</p>
+
+        <div class="task-input">
+            <input type="text" id="taskInput" placeholder="Enter a task">
+            <button id="addBtn">Add Task</button>
+        </div>
+
+        <div class="filters">
+            <button data-filter="all">All</button>
+            <button data-filter="todo">To Do</button>
+            <button data-filter="in-progress">In Progress</button>
+            <button data-filter="done">Done</button>
+        </div>
+
+        <ul id="taskList"></ul>
+    </main>
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>
